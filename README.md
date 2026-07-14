@@ -14,7 +14,7 @@
 
 ### 🧠 About Me
 
-- 🎓 **Master's in ECE** (Data Science, AI & Systems) @ **Rice University** | GPA: **4.0/4.0** *(Expected Dec 2026)*
+- 🎓 **Master's in ECE** (Data Science, AI & Systems) @ **Rice University** | GPA: **3.85/4.0** *(Expected Dec 2026)*
 - 🔬 **Intern – Transformational Technology & Innovation** @ Rice University — building time-series ML forecasting systems on GCP
 - 👩‍🏫 **ML Teaching Assistant** @ Rice University — mentoring 80+ students across ML courses
 - 🌍 Former **Data Intern @ SoraEnergy**, Amsterdam — analyzed 5M+ geospatial data points
