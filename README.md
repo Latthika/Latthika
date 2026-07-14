@@ -6,7 +6,7 @@
 
 <div align="center">
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=6C63FF&center=true&vCenter=true&multiline=true&width=650&height=80&lines=MS+ECE+%40+Rice+University+%7C+GPA+4.0%2F4.0;ML+Researcher+%7C+Teaching+Assistant+%7C+AI+Builder)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=6C63FF&center=true&vCenter=true&multiline=true&width=650&height=80&lines=MS+ECE+%40+Rice+University+%7C+GPA+3.85%2F4.0;ML+Researcher+%7C+Teaching+Assistant+%7C+AI+Builder)](https://git.io/typing-svg)
 
 </div>
 
