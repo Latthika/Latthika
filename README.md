@@ -102,18 +102,6 @@
 
 📄 **Latthika S., et al.** (2024). *Predicting Heart Disease through Machine Learning Methods.* **IJISRT, 2024**
 
----
-
-### 📈 GitHub Stats
-
-<div align="center">
-
-<img src="https://github-readme-stats.vercel.app/api?username=Latthika&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=6C63FF&icon_color=6C63FF&text_color=ffffff" width="48%" />
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=Latthika&theme=tokyonight&hide_border=true&background=0D1117&ring=6C63FF&fire=FF6B6B&currStreakLabel=6C63FF" width="48%" />
-
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Latthika&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=6C63FF&text_color=ffffff" width="40%" />
-
-</div>
 
 ---
 
