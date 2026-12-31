@@ -17,10 +17,10 @@ We trained graph neural networks to catch wrong answers from an AI model. They c
 **[Federated learning for breast cancer diagnosis](https://github.com/Latthika/Federated-Learning-for-Privacy-Preserving-Breast-Cancer-Diagnosis)**
 Ten simulated hospitals trained separately and combined their predictions. Accuracy was 95.2%, against 98.0% with all the data in one place. Team of three.
 
-**Cardiovascular digital twin** (code private, research)
+**Cardiovascular digital twin** ([site](https://latthika.github.io/cardiovascular-digital-twin/), code private, research)
 A search tool and dashboard that match bedside readings to simulated patients, and a redesigned set of simulated patients. Team project, Rice University and UTHealth.
 
-**Rare-disease clinical NLP** (code private, research)
+**Rare-disease clinical NLP** ([site](https://latthika.github.io/rare-disease-clinical-nlp/), code private, research)
 A pipeline that reads hospital notes and sorts findings into present, absent and uncertain. Houston Methodist-Rice Digital Health Institute.
 
 ## Experience
