@@ -14,6 +14,9 @@ Tracks the cost, speed and quality of AI model requests. In a GPU test with 16 r
 **[Reasoning-as-Graphs](https://github.com/Latthika/Reasoning-as-Graphs-Detecting-and-Localising-LLM-Reasoning-Failures-with-Graph-Neural-Networks)**
 We trained graph neural networks to catch wrong answers from an AI model. They caught 0 of 75. Eight simple measurements did better. With Abhirami Kathirvel.
 
+**[Federated learning for breast cancer diagnosis](https://github.com/Latthika/Federated-Learning-for-Privacy-Preserving-Breast-Cancer-Diagnosis)**
+Ten simulated hospitals trained separately and combined their predictions. Accuracy was 95.2%, against 98.0% with all the data in one place. Team of three.
+
 **Cardiovascular digital twin** (code private, research)
 A search tool and dashboard that match bedside readings to simulated patients, and a redesigned set of simulated patients. Team project, Rice University and UTHealth.
 
