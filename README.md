@@ -11,7 +11,7 @@ Master of Electrical and Computer Engineering, Rice University, December 2026. G
 **[YieldOps](https://github.com/Latthika/YieldOps)** ([site](https://latthika.github.io/YieldOps/))
 Tracks the cost, speed and quality of AI model requests. In a GPU test with 16 requests at once, total output rose 13.1 times. Tested on AWS in a staging environment.
 
-**[Reasoning-as-Graphs](https://github.com/Latthika/Reasoning-as-Graphs-Detecting-and-Localising-LLM-Reasoning-Failures-with-Graph-Neural-Networks)**
+**[Reasoning-as-Graphs](https://github.com/Latthika/Reasoning-as-Graphs-Detecting-and-Localising-LLM-Reasoning-Failures-with-Graph-Neural-Networks)** ([site](https://latthika.github.io/Reasoning-as-Graphs-Detecting-and-Localising-LLM-Reasoning-Failures-with-Graph-Neural-Networks/))
 We trained graph neural networks to catch wrong answers from an AI model. They caught 0 of 75. Eight simple measurements did better. With Abhirami Kathirvel.
 
 **[Federated learning for breast cancer diagnosis](https://github.com/Latthika/Federated-Learning-for-Privacy-Preserving-Breast-Cancer-Diagnosis)**
